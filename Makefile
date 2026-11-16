@@ -11,7 +11,7 @@ SRC = \
 
 OBJ = $(SRC:.cpp=.o)
 
-TARGET     = bin/redislite
+TARGET      = bin/redislite
 TEST_TARGET = bin/test_client
 
 all: $(TARGET)
